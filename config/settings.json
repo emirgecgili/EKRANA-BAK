@@ -1,0 +1,9 @@
+{
+  "video_folder": "~/Movies/GozTakip",
+  "face_missing_threshold": 1.5,
+  "check_interval": 0.05,
+  "show_camera_preview": false,
+  "autostart_on_launch": false,
+  "shuffle_videos": false,
+  "language": "tr"
+}
